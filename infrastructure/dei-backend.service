@@ -1,0 +1,12 @@
+[Unit]
+Description=DEI Campus Pulse Backend Service
+After=network.target
+
+[Service]
+User=amit
+WorkingDirectory=/raid/amit/mylearning/dei-campus-pulse
+ExecStart=/raid/amit/mylearning/dei-campus-pulse/backend/.venv/bin/python -m uvicorn backend.src.main:app --host 0.0.0.0 --port 8010
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+[Unit]
+Description=DEI Campus Pulse Frontend Service
+After=network.target
+
+[Service]
+User=amit
+WorkingDirectory=/raid/amit/mylearning/dei-campus-pulse/frontend
+ExecStart=/raid/amit/mylearning/.nvm/versions/node/v22.22.2/bin/npm run start -- -p 3001
+Restart=always
+Environment=PATH=/raid/amit/mylearning/.nvm/versions/node/v22.22.2/bin:/usr/local/bin:/usr/bin:/bin
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

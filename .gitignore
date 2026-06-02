@@ -1,0 +1,32 @@
+# Python virtual environment
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node/React dependencies and builds
+node_modules/
+.next/
+dist/
+out/
+build/
+tsconfig.tsbuildinfo
+
+# Database and uploaded files
+*.db
+dei_campus_pulse.db
+uploads/
+
+# Environment files and logs
+.env
+.env.*
+*.log
+backend_server.log
+nohup.out
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
